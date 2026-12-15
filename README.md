@@ -83,5 +83,5 @@ Dashboard in Power BI
 
 Finally, We have built an interactive dashboard in Power BI
 
-
+<img width="2018" height="1152" alt="image" src="https://github.com/user-attachments/assets/cd176caf-2c76-451e-8cc2-352461c32f3a" />
 
