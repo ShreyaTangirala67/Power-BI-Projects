@@ -87,7 +87,7 @@ Finally, We have built an interactive dashboard in Power BI
 
 Git Commands:
 
-Finally, using git commands in terminal and pushed the project into the GIT Repo
+Finally, Used git commands in terminal to push the project into the GITHUB
 
 1.Create Repo: Creating the repository from the github portal 
 
