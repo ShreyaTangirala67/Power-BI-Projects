@@ -85,3 +85,49 @@ Finally, We have built an interactive dashboard in Power BI
 
 <img width="2018" height="1152" alt="image" src="https://github.com/user-attachments/assets/cd176caf-2c76-451e-8cc2-352461c32f3a" />
 
+Git Commands:
+
+Finally, using git commands in terminal and pushed the project into the GIT Repo
+
+1.Create Repo: Creating the repository from the github portal 
+
+2.Cloning : Cloning the repo to our local machine
+
+Command: 
+
+        Git clone “URL of the Repo”
+        
+3.New branch: Creating a new branch 
+
+Command: 
+
+        Git checkout -b <new_branch_name>
+        
+4.Checking Status: Checking the branch status to which branch it is connected.
+
+Command: 
+
+    		Git status
+        
+5.Adding the files changed: Add the modified files to the git 
+
+Command: 
+		
+        Git add <File_name or Folder_name>
+      
+6.Commit the files: Commit the files to the github repo
+
+Command: 
+		
+        Git commit -m “Message”
+
+7. Push: Pushing the file to the new branch
+
+Command: 
+		
+        Git push –-set-upstream origin <branch_name>
+
+8.Pull Request: Compare and raise a pull request to merge the code into the branch from github portal 
+
+
+
