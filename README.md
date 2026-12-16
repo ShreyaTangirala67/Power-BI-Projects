@@ -97,7 +97,7 @@ Command:
 
         Git clone “URL of the Repo”
         
-3.New branch: Creating a new branch 
+3.New branch: Creating a new branch after cloning the repo and then drag and drop the modified files/folders into the repo folder in your local machine and then create a branch
 
 Command: 
 
